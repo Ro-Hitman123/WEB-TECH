@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+:root{
+    --color:rgb(235, 96, 119);
+    --seccolor:rgb(183, 143, 0);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+        .nav{
+            background-color: var(--color);
+        }
+
+        ul li:first-child{
+           --color: rgb(252, 109, 0);
+           background-color: var(--color);
+        }
+
+        ul{
+            display: flex;
+        }
+
+        ul li{
+            list-style: none;
+            border: 2px solid var(--seccolor);
+        }
+
+        .container{
+            background-color: rgb(44, 127, 99);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="nav">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </div>
+    <div class="container">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione quo maiores commodi reiciendis sint quibusdam sapiente sequi fugiat tempora fugit nesciunt officia, minima rem provident aspernatur? Quod laudantium nisi optio?</div>
+</body>
+</html>

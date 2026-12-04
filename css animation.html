@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: aliceblue;
+            height: 80vh;
+            width: 30vw;
+        }
+
+        .box{
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            animation: kritagyakoanimation 3s ease-in-out 0s 1, 
+                        kritagya1 3s ease-in-out 0s 1 ;
+            /* animation-direction: alternate; */
+            animation-fill-mode: forwards; 
+            /* animation-play-state: paused; */
+        }
+
+        @keyframes kritagyakoanimation {
+            from{
+                background-color: red;
+            }
+            to{
+                background-color: yellow;
+                transform: translateX(1000px) translateY(500px);
+            }
+        }
+
+        @keyframes kritagya1{
+            0%{
+            transform: rotate(100deg);   
+            }
+            20%{
+            transform: rotate(200deg);  
+            }
+            40%{
+            transform: rotate(300deg);  
+            }
+            60%{
+            transform: rotate(400deg);  
+            }
+            80%{
+            transform: rotate(500deg);  
+            }
+            100%{
+            transform: rotate(600deg);  
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            
+        </div>
+    </div>
+</body>
+</html>

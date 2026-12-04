@@ -1,0 +1,134 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8edf3;
+    color: #333;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* Header */
+header {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px 8px 0 0;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Aside */
+aside {
+    background-color: #dce6f1;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+aside address {
+    font-style: normal;
+    font-size: 15px;
+}
+
+/* Profile Image */
+figure {
+    text-align: center;
+}
+
+figure img {
+    width: 130px !important;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+/* Main Content */
+main {
+    background-color: white;
+    padding: 25px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 22px;
+}
+
+section h2 {
+    color: #183153;
+    font-size: 20px;
+    border-bottom: 2px solid #183153;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+section p {
+    text-align: justify;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Horizontal Lines */
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+    background-color: #183153;
+    color: white;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 0 0 8px 8px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    aside {
+        flex-direction: column-reverse;
+        gap: 15px;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Training</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        header{
+            position: sticky;
+            top: 0;
+        }
+
+        .navbar{
+            height: 80px;
+            width: 100%;
+            background-color: rgb(255, 145, 0);
+            display: flex;
+            align-items: center;
+        }
+
+        nav ul li{
+            display: inline;
+            margin: 30px;
+        }
+
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+        }
+
+        .main{
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+
+        .middle{
+            height: 900px;
+            width: 100%;
+            background-color: black;
+            display: flex;
+        }
+
+        .container1{
+            height: 500px;
+            width: 450px;
+            background-color: red;
+            margin: 100px 0 0 50px;
+            border-radius: 20px;
+        }
+
+        .container2{
+            height: 500px;
+            width: 450px;
+            background-color: blue;
+            margin: 100px 0px 0 510px;
+            border-radius: 20px;
+        }
+
+        .label{
+            height: 90px;
+            width: 60%;
+            background-color: antiquewhite; 
+            border: 2px solid white;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px;
+            font-size: xx-large;
+        }
+
+        .footer{
+            height: 100px;
+            width: 100%;
+            background-color: aquamarine;
+        }
+
+        .orange-box{
+            height: 60px;
+            width: 60px;
+            background: orange;
+            position: fixed;
+            border-radius: 100%;
+            bottom: 20px;
+            right: 25px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About Us</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Contact</a></li>
+                    <li><a href="/">Blog</a></li>
+                    <li><a href="/">More</a></li>
+                </ul>
+            </nav>
+        </div>
+        </header>
+        <main class="main">
+            <div class="middle">
+                <div class="container1">
+                     <p></p>
+                </div>
+                <div class="container2">
+                    <p></p>
+                </div>
+            </div>
+            <div class="label">Welcome to Sigma Web Development Express</div>
+            <div class="orange-box"></div>
+        </main>
+        <footer>
+        <div class="footer"></div>
+        </footer>
+</body>
+</html>

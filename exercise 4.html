@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        :root{
+            --firstcolor:rgb(5, 72, 130);
+            --secondcolor:white;
+            --thirdcolor:rgb(196, 240, 252);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            background-color:var(--thirdcolor);
+        }
+        nav{
+            background-color: var(--firstcolor);
+            padding: 15px;
+        }
+
+        ul li{
+            list-style: none;
+            display: inline;
+            padding: 15px;
+        }
+
+        ul li a{
+            text-decoration: none;
+            color: var(--secondcolor);
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Contact</a></li>
+                <li><a href="/">More</a></li>
+            </ul>
+        </nav>
+     </header>
+</body>
+</html>

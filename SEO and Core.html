@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <form action="post">
+        <div>
+            <label for="name">Enter your name :</label>
+            <input type="text" id="name" autofocus>
+        </div>
+        <div>
+            <label for="Gender">Gender : </label>
+            <input type="hidden" id="Gender">
+            <input type="radio" id="male" name="Gender">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="Gender">
+            <label for="female">Female</label>
+        </div>
+
+        <div>
+            <label for="fruits">Select Fruits :</label>
+            <select name="Fruits" id="fruits">
+                <option value="Apple">Apple</option>
+                <option value="Papaya">Papaya</option>
+                <option value="Gauva">Gauva</option>
+            </select>
+        </div>
+        <div>
+            <label for="comment" autofocus="">Say your thoughts :</label> <br>
+            <textarea name="Comment" id="comment" rows="4" cols="50"></textarea>
+        </div>
+    </form>
+</body>
+
+</html>
