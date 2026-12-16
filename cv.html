@@ -5,14 +5,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Curriculum Vitae of Kritagya Khanal">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="cv.css">
+    <link rel="stylesheet" href="https://icons8.com/icon/88661/copyright">
     <title>CV</title>
 </head>
+
 <body>
-    <header>
-        <h1>CURRICULUM VITAE</h1>
-        <p>Kritagya Khanal</p>
+    <header class="head">
+        <a href="" class="head__logo">Kritagya.</a>
+        <nav class="head__nav">
+            <a href="#About" class="head__link">About</a>
+            <a href="#Skills" class="head__link">Skills</a>
+            <a href="#Projects" class="head__link">Projects</a>
+            <a href="#Education" class="head__link">Education</a>
+            <a href="#Contact" class="head__link">Contact</a>
+        </nav>
     </header>
-    <aside>
+    <div class="fakeheader"></div>
+    <!-- <aside>
         <address>
             <p>Banganga 2, Pipara | 9765862465 | khanalkritagya29@gmail.com</p>
         </address>
@@ -20,90 +31,105 @@
             <img src="img/Pi7_Passport_Photo.jpeg" alt="Kritagya Khanal" style="width: 7%;">
         </figure>
     </aside>
-    <hr>
+    <hr>s -->
     <main>
-        <section>
-            <div class="care">
-                <h2>1. Career Objective</h2>
-                <p>
-                    A motivated and hardworking BSc CSIT student seeking
-                    an opportunity to apply my technical knowledge,
-                    develop practical skills, and contribute to an
-                    organization's success.
+        <section class="home">
+            <div class="home__div">
+                <h1 class="home__h1">
+                    <span class="home__span">Hi, I'm</span>
+                    <span class="home__span home__span--mid">Kritagya</span>
+                    <span class="home__span">Khanal.</span>
+                </h1>
+                <p class="home__p">
+                    BSc CSIT student from Nepal. I write Python and C, and I like turning ideas into working software.
                 </p>
+                <div class="home__divbtn">
+                    <button class="home__btn">See my projects</button>
+                    <button class="home__btn--small">Contact me</button>
+                </div>
             </div>
-        </section>
-        <hr>
-        <section>
-            <div class="per">
-                <h2>2. Personal Information</h2>
-                <p>Name: Kritagya Khanal</p>
-                <p>Address: Banganga 2, Pipara</p>
-                <p>Nationality: Nepali</p>
-                <p>Gender: Male</p>
-            </div>
-        </section>
-        <hr>
-        <section>
-            <div class="edu">
-                <h2>3. Educational Qualification</h2>
-                <ul>
-                    <li>BSc CSIT - Running</li>
-                    <li>+2 - Completed</li>
-                    <li>SEE - Completed</li>
-                </ul>
-            </div>
-        </section>
-        <hr>
-        <section>
-            <div class="tech">
-                <h2>4. Technical Skills</h2>
-                <ul>
-                    <li>Python</li>
-                    <li>NumPy</li>
-                    <li>C Programming</li>
-                    <li>HTML</li>
-                    <li>MySQL</li>
-                </ul>
-            </div>
-        </section>
-        <hr>
-        <section>
-            <div class="perso">
-                <h2>5. Hobbies</h2>
-                <ul>
-                    <li>Playing Cricket</li>
-                    <li>Playing Chess</li>
-                    <li>Traveling</li>
-                </ul>
-            </div>
-        </section>
-        <hr>
-        <section>
-            <div class="lan">
-                <h2>6. Languages</h2>
-                <ul>
-                    <li>Nepali</li>
-                    <li>English</li>
-                    <li>Hindi</li>
-                </ul>
-            </div>
-        </section>
-        <hr>
-        <section>
-            <h2>7. Declaration</h2>
-            <p>
-                I hereby declare that all the information provided
-                above is true to the best of my knowledge.
-            </p>
-        </section>
-    </main>
-    <hr>
-    <footer>
-        <p>Date: 2083/ 08/ 08</p>
-        <p>Signature: Kritagya Khanal</p>
-    </footer>
 
+            <div class="home__div2">
+                <img src="img/Pi7_Passport_Photo.jpeg" alt="" class="home__img">
+            </div>
+        </section>
+
+        <section class="about">
+            <h2 class="about__h2">About me</h2>
+            <div class="about__div">
+                <div class="about__container">
+                    <h3 class="about__h3">K</h3>
+                </div>
+                <div class="about__span">
+                    <p>I’m a computer science student who likes understanding how things work and then building my own
+                        version. Replace this paragraph with your story: what got you into programming and what you’re
+                        learning now.</p>
+                    <p>Away from the screen, I play cricket and chess, and I love to travel.</p>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section class="skill">
+            <h2 class="skill__h2">Skills</h2>
+            <div class="skill__div">
+                <p class="skill__p">Programming</p>
+                <div class="skill__prog">
+                    <span class="skill__s1">Python</span>
+                    <span class="skill__s1">NumPy</span>
+                    <span class="skill__s1">Pandas</span>
+                    <span class="skill__s1">C</span>
+                </div>
+                <p class="skill__p">Web and data</p>
+                <div class="skill__web">
+                    <span class="skill__s2">HTML</span>
+                    <span class="skill__s2">CSS</span>
+                    <span class="skill__s2">MySQL</span>
+                </div>
+                <p class="skill__p">Languages</p>
+                <div class="skill__lang">
+                    <span class="skill__s3">NEPALI</span>
+                    <span class="skill__s3">ENGLISH</span>
+                    <span class="skill__s3">HINDI</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="edu">
+            <h2 class="edu__h2">Education</h2>
+            <ul class="edu__ul">
+                <li>
+                    <h3 class="edu__h3">BSc CSIT</h3>
+                    <p class="edu__p">Currently studying · Bhairahawa Multiple Campus</p>
+                </li>
+                <li>
+                    <h3 class="edu__h3">+2 (Higher Secondary)</h3>
+                    <p class="edu__p">Completed · Shree Janata Secondary School</p>
+                </li>
+                <li>
+                    <h3 class="edu__h3">SEE</h3>
+                    <p class="edu__p">Completed · Shree Janata Secondary School</p>
+                </li>
+            </ul>
+        </section>
+        <footer class="foot">
+            <div class="foot__div">
+                <h2 class="foot__h2">Let’s work together</h2>
+                <p class="foot__p">Have an opportunity, a project or a question? Send me an <br> email.</p>
+                <button class="foot__btn">Email me</button>
+            </div>
+            <p class="foot__p1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                    <path
+                        d="M14 9.75a3.016 3.016 0 0 0 -4.163 .173a2.993 2.993 0 0 0 0 4.154a3.016 3.016 0 0 0 4.163 .173" />
+                </svg>
+                <span>
+                    Kritagya Khanal
+                </span></p>
+        </footer>
 </body>
 
 </html>
